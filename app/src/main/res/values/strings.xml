@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SubTrack</string>
+    <string name="widget_description">Monthly total and next subscription renewal</string>
+</resources>

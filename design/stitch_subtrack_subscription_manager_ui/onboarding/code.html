@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#d0bcff",
+                    "tertiary-container": "#ca801e",
+                    "on-surface": "#e7e0ed",
+                    "primary-container": "#a078ff",
+                    "error-container": "#93000a",
+                    "surface-container-highest": "#37333d",
+                    "primary": "#d0bcff",
+                    "surface-container-low": "#1d1a23",
+                    "primary-fixed": "#e9ddff",
+                    "on-error": "#690005",
+                    "on-secondary-fixed-variant": "#004395",
+                    "inverse-on-surface": "#322f39",
+                    "surface-bright": "#3b3742",
+                    "inverse-surface": "#e7e0ed",
+                    "secondary": "#adc6ff",
+                    "surface-dim": "#15121b",
+                    "error": "#ffb4ab",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "on-secondary-container": "#e6ecff",
+                    "on-tertiary-fixed": "#2c1700",
+                    "surface-container-lowest": "#0f0d15",
+                    "on-primary-fixed-variant": "#5516be",
+                    "surface-variant": "#37333d",
+                    "on-secondary-fixed": "#001a42",
+                    "on-secondary": "#002e6a",
+                    "surface-container": "#211e27",
+                    "background": "#0F1115",
+                    "on-error-container": "#ffdad6",
+                    "secondary-container": "#0566d9",
+                    "on-primary": "#3c0091",
+                    "on-tertiary": "#482900",
+                    "on-tertiary-fixed-variant": "#673d00",
+                    "tertiary-fixed-dim": "#ffb869",
+                    "surface-tint": "#d0bcff",
+                    "outline-variant": "#494454",
+                    "on-tertiary-container": "#3f2300",
+                    "tertiary": "#ffb869",
+                    "on-primary-fixed": "#23005c",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-background": "#e7e0ed",
+                    "on-surface-variant": "#cbc3d7",
+                    "outline": "#958ea0",
+                    "on-primary-container": "#340080",
+                    "surface-container-high": "#2c2832",
+                    "surface": "#15121b",
+                    "tertiary-fixed": "#ffdcbb",
+                    "inverse-primary": "#6d3bd7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "24px",
+                    "section-padding": "32px",
+                    "base": "8px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["32px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(26, 29, 36, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glowing-button {
+            box-shadow: 0 10px 20px -5px rgba(139, 92, 246, 0.4);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        .delay-1 { animation-delay: 1s; }
+        .delay-2 { animation-delay: 2s; }
+        .delay-3 { animation-delay: 3s; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen overflow-hidden font-body-lg">
+<!-- Top Navigation (Shell Suppressed but Logo Active) -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-center items-center px-margin-mobile h-16">
+<span class="text-headline-md font-headline-md font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">SubTrack</span>
+</header>
+<main class="relative w-full h-screen flex flex-col items-center justify-between pt-24 pb-12 px-margin-mobile">
+<!-- Animated Background Elements -->
+<div class="absolute inset-0 z-0 pointer-events-none">
+<div class="absolute top-1/4 left-10 animate-float">
+<div class="glass-card w-20 h-20 rounded-2xl flex items-center justify-center p-4">
+<img class="w-full h-full object-contain filter grayscale invert brightness-200" data-alt="A premium 3D glassmorphic icon of the Netflix logo, rendered with soft frosted glass textures and deep purple shadows. The icon floats in a dark, tech-oriented space with subtle bioluminescent highlights around the edges. The aesthetic is ultra-modern, minimalist, and high-fidelity, following a professional fintech design language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUiYUkQ53HyEwGOoSe1wrLd4EU-wsgHtQuQhUV2KDdXR4osm3NyoYIi2hfTMgz3n-A4ONjnmRsPkHHmzTqh8IG4wtDM8a9ipxqCWi5exWrqRA0D4-54ySvHjX9vY-QgpQbsOdX9WmMBsx3dmZs552AgI12-uKVxLh3sIhUN87rMwVNQlfNjJb25wGoDaglXLryDpkwlXD2lmIDPVEUqsZrG2b-si_yVlmiGLd1KqGrV85p4QsHFbhGK0NAwIaCB1UQCfJ_z9_iQD0z"/>
+</div>
+</div>
+<div class="absolute top-1/3 right-12 animate-float delay-1">
+<div class="glass-card w-24 h-24 rounded-2xl flex items-center justify-center p-5">
+<img class="w-full h-full object-contain filter grayscale invert brightness-200" data-alt="A high-end 3D Spotify icon with a frosted glass effect, featuring translucent layers and a soft internal glow. The icon is suspended in a dark space with a clean, minimalist fintech vibe. Subtle blue and purple atmospheric lighting reflects off the glass surfaces, creating a sense of depth and premium digital craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-n8w7exp4OSQ--fI_QnTQ2tK5as5D56cFqzae5ambmD0vFl0aQ22hlUM7RaFS4Jl07rcMU9KvkDgAkfYDF08kyR6aOiIHxXhfzS6jD5ApDCnco58X4jnSqEFg_CJlQYe1PXsYa7ge6yN4h3PWd5TloeJa1v9RswBt_RLJSNVwh0hXnpfCapOQV2ArhebW_YTNrFLgZELj-5kkma49qAfhhMtDbAaXWa_EQN3ptvskrtbe5hmwq2vu6cOAyrchfcGDheSF13MI6Ejq"/>
+</div>
+</div>
+<div class="absolute bottom-1/3 left-16 animate-float delay-2">
+<div class="glass-card w-16 h-16 rounded-xl flex items-center justify-center p-3">
+<img class="w-full h-full object-contain filter grayscale invert brightness-200" data-alt="A sleek, futuristic 3D icon for ChatGPT and OpenAI, designed with a glassmorphic style. The icon has a frosted texture and 1px thin borders that catch the light. It is set against a deep obsidian background, part of a sophisticated visual narrative for a high-end financial application. The mood is precise and technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIzgK5QqqvYMUTHzG2zKBMcjmiFlzq-dGPq65HcLi6DXndTRJsXU7EKxs7CxtB08AC1IpYxgJ3CAjeo8bi1gE9lOhHfQj1urp_V8RHguFHmDO0cM3NnauUpLuEHtjjSBrXnSFi-BaqCVVA_dLNqhzMqdsLnQSIMYpCliuhE3ukGS_Is1Y-ctyjjKfcBGJ5JRXlzbO9ktj0mvnC-MH-Z6uqedwxT2SZtIGsQ2EilwXriPxLrkvv3p75WGYRYwtnsnO20qpPO9OrNmKn"/>
+</div>
+</div>
+<div class="absolute bottom-1/4 right-20 animate-float delay-3">
+<div class="glass-card w-22 h-22 rounded-2xl flex items-center justify-center p-4">
+<img class="w-full h-full object-contain filter grayscale invert brightness-200" data-alt="A professional 3D YouTube icon with heavy frosted glass textures and a glowing core. The icon is part of a series of floating digital assets in a dark-themed UI. The lighting is dramatic yet soft, highlighting the translucent quality of the materials. The design feels like a modern productivity tool's artistic hero element." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKoMou4eibTNehjF5PikS9xRgSEOG7cf8DdEzCGrucudHbMGP7jpkknvVfYQuOc6wxMh51ebyOkikil1rcGGdVFaGtOECc_aDiNfq6c3SV4gwSVSb0f43oF7ChOJvxJIKB1iPImGV3keJ_QoOpnA2QBb7J5xaFVMWqkG6LJfOZCV8wcozWd9qpgfIoCUuvdeDTxG_wA3KAywSY0m3QcWFZJAU-suTNov4150BmUJW-y0lDQJ2C-eaaiFqsCcPrFH6xjq62CVFIcyJc"/>
+</div>
+</div>
+</div>
+<!-- Content Canvas -->
+<div class="relative z-10 w-full max-w-lg flex flex-col items-center text-center mt-20">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface mb-4 leading-tight">
+                Track all your subscriptions in one place
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xs mb-12">
+                Never forget renewals or free trials again.
+            </p>
+</div>
+<!-- CTA & Bottom Section -->
+<div class="relative z-10 w-full max-w-sm flex flex-col gap-6 items-center">
+<button class="w-full py-4 px-6 bg-gradient-to-r from-primary-container to-secondary-container text-on-primary-container font-headline-md text-headline-md rounded-lg glowing-button transition-all active:scale-95 flex items-center justify-center gap-2">
+<span>Get Started</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<div class="flex items-center gap-2">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-background overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close up portrait of a professional male user in his 30s, with a friendly expression. The lighting is high-key and modern, set against a blurred office background. This image serves as a customer avatar for a premium fintech application, emphasizing trust and accessibility in a clean, minimalist style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUPJY-nQ5hekHeaqdlGEm0dZUPPuqh7aTSWJUY5Kvf1acDKoX5v2mHsNiVE7jiZp7opn0UTyzGGnhysT78Slx215tS6GjD7iJc9J4PmkvTbxnCmhz2jLorRiS2UkTcRyPgijnDodwfowgqlsAGdx4PjBcuAY7c9dG9NcbDCqxlBNRGWbOqbDbbERLOCeRwav6yqRoOAOoYsnhIJl07EHRULXIiExK5LYJRvG9C4j_uTa_zbwExRt9eAQ6roSEilnedyFlBt_ZSc_TV"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-background overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young professional woman with a soft smile, representing a diverse user base. The photo is styled with a high-end commercial aesthetic, featuring soft natural lighting and a neutral background. It is used as a user profile avatar in a sleek, dark-mode software interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeUXF7AawfS2Hm2bWmkb4iFSE2XF24o3YIpW1u_U6ia2HlO0NbVwSX8xZxpFra5I1PmL7gIpc-7mw2yFg4Q848alRIMEBTeQU9aavPeZ7sy0MkBdj8_3-oZssaJ3BSlreMjrKCxWQHjxGQ3SmVCRsGKJ3uDH_20on6bBTZl-XhIA_lN-lKUqS8xqdFGXWH4-dIlTU6EgV7H0vdEbppD4JQKBDpiYPxrnQ-Tszg7wusW6auuWQpHxk8jsC7l6LqKUVR_XXZbJfmk1by"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-background overflow-hidden bg-surface-container flex items-center justify-center text-xs font-bold text-on-surface-variant">
+                        +10k
+                    </div>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Joined by over 10,000 trackers</p>
+</div>
+</div>
+</main>
+<!-- Bottom indicator for mobile ergonomics -->
+<div class="fixed bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-white/10 rounded-full"></div>
+<script>
+        // Micro-interaction for the button hover
+        const btn = document.querySelector('.glowing-button');
+        btn.addEventListener('mousemove', (e) => {
+            const rect = btn.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            btn.style.setProperty('--x', `${x}px`);
+            btn.style.setProperty('--y', `${y}px`);
+        });
+
+        // Simple enter animation on load
+        window.addEventListener('DOMContentLoaded', () => {
+            const content = document.querySelector('.relative.z-10');
+            content.style.opacity = '0';
+            content.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                content.style.transition = 'all 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+                content.style.opacity = '1';
+                content.style.transform = 'translateY(0)';
+            }, 300);
+        });
+    </script>
+</body></html>

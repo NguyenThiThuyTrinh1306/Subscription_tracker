@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SubTrack Widget Preview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#d0bcff",
+                    "tertiary-container": "#ca801e",
+                    "on-surface": "#e7e0ed",
+                    "primary-container": "#a078ff",
+                    "error-container": "#93000a",
+                    "surface-container-highest": "#37333d",
+                    "primary": "#d0bcff",
+                    "surface-container-low": "#1d1a23",
+                    "primary-fixed": "#e9ddff",
+                    "on-error": "#690005",
+                    "on-secondary-fixed-variant": "#004395",
+                    "inverse-on-surface": "#322f39",
+                    "surface-bright": "#3b3742",
+                    "inverse-surface": "#e7e0ed",
+                    "secondary": "#adc6ff",
+                    "surface-dim": "#15121b",
+                    "error": "#ffb4ab",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "on-secondary-container": "#e6ecff",
+                    "on-tertiary-fixed": "#2c1700",
+                    "surface-container-lowest": "#0f0d15",
+                    "on-primary-fixed-variant": "#5516be",
+                    "surface-variant": "#37333d",
+                    "on-secondary-fixed": "#001a42",
+                    "on-secondary": "#002e6a",
+                    "surface-container": "#211e27",
+                    "background": "#15121b",
+                    "on-error-container": "#ffdad6",
+                    "secondary-container": "#0566d9",
+                    "on-primary": "#3c0091",
+                    "on-tertiary": "#482900",
+                    "on-tertiary-fixed-variant": "#673d00",
+                    "tertiary-fixed-dim": "#ffb869",
+                    "surface-tint": "#d0bcff",
+                    "outline-variant": "#494454",
+                    "on-tertiary-container": "#3f2300",
+                    "tertiary": "#ffb869",
+                    "on-primary-fixed": "#23005c",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-background": "#e7e0ed",
+                    "on-surface-variant": "#cbc3d7",
+                    "outline": "#958ea0",
+                    "on-primary-container": "#340080",
+                    "surface-container-high": "#2c2832",
+                    "surface": "#15121b",
+                    "tertiary-fixed": "#ffdcbb",
+                    "inverse-primary": "#6d3bd7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "24px",
+                    "section-padding": "32px",
+                    "base": "8px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["32px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(26, 29, 36, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .android-glow {
+            box-shadow: 0 10px 20px -5px rgba(139, 92, 246, 0.3);
+        }
+        .os-background {
+            background: radial-gradient(circle at top left, #2c174d 0%, #15121b 100%);
+        }
+        .mask-gradient {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Shell (Injected Styles Applied) -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 bg-background/80 backdrop-blur-xl border-b border-white/5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center overflow-hidden border border-white/10">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close-up high-resolution portrait of a stylish user with soft studio lighting. The aesthetic is clean and professional, matching a premium dark-themed application. Subtle purple rim lighting reflects off the subject's features, blending perfectly with a minimalist-glassmorphic UI design that favors deep-space surfaces and vibrant financial tool motifs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByTPKIJFjB-lOOmll56FDK4DlNw4iVn8Y_GEDs3xX2SNf3kuZuXh2zPrpzPOjGh5T1DMlXH5tt6XBD2I9FuzCaORPmENZelV_t7Ir8_RKY91iZPt17ukJBYZXl_mBHJ78RPx0tzTPpgW2evcb2U1j6LOhs2DxCVNFYKla0GbVvz6Yy-CL_oRxPghPXnaQ10HI6PLo4hdN3Y0PLoeUREYHQgjUXfN9z1_BH86QFyNIKxeHYau9vicDbhcSG6RiSRohUxt3FxZU76PM3"/>
+</div>
+<span class="text-headline-md font-headline-md font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">SubTrack</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:opacity-80 transition-opacity soft-glow">
+<span class="material-symbols-outlined text-primary" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-margin-mobile max-w-lg mx-auto space-y-12">
+<!-- OS Mockup Container -->
+<section class="relative">
+<div class="text-center mb-8">
+<h1 class="font-display-lg-mobile text-display-lg-mobile mb-2">Widget Preview</h1>
+<p class="text-on-surface-variant font-body-md">Bring SubTrack to your 2026 Home Screen.</p>
+</div>
+<!-- Android 2026 Mockup Frame -->
+<div class="os-background relative w-full aspect-[9/19] rounded-[3rem] border-[8px] border-surface-container-highest shadow-2xl overflow-hidden ring-4 ring-white/5">
+<!-- Status Bar -->
+<div class="flex justify-between items-center px-8 pt-4 text-xs font-bold text-white/60">
+<span>9:41</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[14px]" data-icon="signal_cellular_4_bar">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-[14px]" data-icon="wifi">wifi</span>
+<span class="material-symbols-outlined text-[14px]" data-icon="battery_full">battery_full</span>
+</div>
+</div>
+<!-- Homescreen Content -->
+<div class="p-6 space-y-6">
+<!-- Date/Clock -->
+<div class="py-10 text-center">
+<span class="text-5xl font-bold tracking-tighter text-white">Tuesday</span>
+<p class="text-xl text-primary mt-1">October 14</p>
+</div>
+<!-- WIDGET 1: LARGE COUNTDOWN (Glassmorphic) -->
+<div class="glass-panel p-5 rounded-lg space-y-4 android-glow transition-transform hover:scale-[1.02]">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="event_repeat">event_repeat</span>
+<span class="font-label-sm text-label-sm text-white/70 uppercase">Next Renewal</span>
+</div>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] rounded-full border border-primary/20">Netflix</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-bold text-white">03</span>
+<span class="text-lg text-white/50">Days Left</span>
+</div>
+<div class="w-full bg-white/5 h-1.5 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-primary to-secondary h-full w-4/5"></div>
+</div>
+</div>
+<!-- WIDGET 2: MEDIUM SPEND (Glassmorphic) -->
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-panel p-4 rounded-lg space-y-2 border-l-4 border-l-secondary">
+<span class="font-label-sm text-label-sm text-white/50 block">Monthly</span>
+<div class="text-xl font-bold text-white">$142.50</div>
+</div>
+<div class="glass-panel p-4 rounded-lg space-y-2 border-l-4 border-l-tertiary">
+<span class="font-label-sm text-label-sm text-white/50 block">Active</span>
+<div class="text-xl font-bold text-white">12 Subs</div>
+</div>
+</div>
+<!-- App Grid Mock -->
+<div class="grid grid-cols-4 gap-6 pt-8">
+<div class="flex flex-col items-center gap-1">
+<div class="w-12 h-12 bg-surface-container-highest rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-white/40" data-icon="mail">mail</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-12 h-12 bg-primary rounded-2xl flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-on-primary" data-icon="subscriptions">subscriptions</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-12 h-12 bg-surface-container-highest rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-white/40" data-icon="camera">camera</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-12 h-12 bg-surface-container-highest rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-white/40" data-icon="map">map</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-white/20 rounded-full"></div>
+</div>
+</section>
+<!-- Customization Controls -->
+<section class="space-y-6">
+<h2 class="text-headline-md font-headline-md">Widget Settings</h2>
+<!-- Bento Settings -->
+<div class="grid grid-cols-1 gap-4">
+<div class="glass-panel p-5 rounded-lg flex items-center justify-between">
+<div>
+<div class="font-bold text-white">Transparency</div>
+<div class="text-sm text-on-surface-variant">Glassmorphic intensity</div>
+</div>
+<input class="accent-primary w-24" type="range"/>
+</div>
+<div class="glass-panel p-5 rounded-lg flex items-center justify-between">
+<div>
+<div class="font-bold text-white">Live Activities</div>
+<div class="text-sm text-on-surface-variant">Update countdown in real-time</div>
+</div>
+<div class="w-12 h-6 bg-primary-container rounded-full relative flex items-center px-1">
+<div class="w-4 h-4 bg-white rounded-full translate-x-6"></div>
+</div>
+</div>
+</div>
+<!-- CTA -->
+<button class="w-full py-4 bg-gradient-to-r from-primary to-secondary text-on-primary font-bold rounded-lg android-glow hover:scale-[1.02] transition-transform flex items-center justify-center gap-2">
+<span>Apply Widgets</span>
+<span class="material-symbols-outlined text-sm" data-icon="magic_button">magic_button</span>
+</button>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Injected Styles Applied) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile pb-6 pt-3 bg-surface-container/80 backdrop-blur-2xl border-t border-white/10 shadow-[0_-10px_30px_-15px_rgba(0,0,0,0.3)] rounded-t-lg">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-label-sm font-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="bar_chart">bar_chart</span>
+<span class="text-label-sm font-label-sm">Stats</span>
+</a>
+<!-- ACTIVE TAB: CALENDAR (as it relates to next renewal visualization) -->
+<a class="flex flex-col items-center justify-center text-primary fill-primary scale-95 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="text-label-sm font-label-sm">Calendar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-white/5 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-label-sm font-label-sm">Profile</span>
+</a>
+</nav>
+<script>
+        // Subtle OS-like float animation for the phone frame
+        document.addEventListener('DOMContentLoaded', () => {
+            const frame = document.querySelector('.os-background');
+            window.addEventListener('mousemove', (e) => {
+                const moveX = (e.clientX - window.innerWidth / 2) / 50;
+                const moveY = (e.clientY - window.innerHeight / 2) / 50;
+                frame.style.transform = `rotateY(${moveX}deg) rotateX(${-moveY}deg)`;
+            });
+        });
+    </script>
+</body></html>
